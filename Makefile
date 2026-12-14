@@ -32,7 +32,7 @@ vet:
 typecheck:
 	pnpm typecheck
 
-# The pre-change gauntlet from CLAUDE.md. `typecheck` runs `pnpm -r typecheck`,
+# Workspace checks. `typecheck` runs `pnpm -r typecheck`,
 # which includes the playground's `astro check`.
 check: vet test typecheck
 
