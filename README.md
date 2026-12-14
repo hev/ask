@@ -81,6 +81,21 @@ Engineering changes that touch the design start as an RFC in
 writing code. Changes to the public surface update the matching page under
 [`docs/`](docs) in the same PR.
 
+### Reviewing public changes
+
+Check the package exports and options in `packages/ui`, the overlay's
+`data-hev-ask-open` trigger and `hev-ask:mode` preference, the endpoint's JSON
+and SSE responses, CLI verbs and virtual modules. Bump the package version
+for public API changes and run `make check`. For anchor or chunking changes,
+also run `pnpm digest:verify` against the playground.
+
+Write for a docs author evaluating search. Keep setup and tradeoffs in the
+[overview](docs/README.md) and framework wiring in the component reference.
+Use relative links and plain GitHub Markdown, and edit diagrams in their code
+blocks. Use `https://docs.example.com/api/ask` in examples. Distinguish the
+shipped Astro integration from [proposed adapters](docs/rfcs/0004-beyond-astro-host-neutral-adapters.md).
+Use “ask digest” except when documenting legacy names or migrations.
+
 ## Releasing
 
 `packages/ui` is published to npm as `@hevmind/ask`.

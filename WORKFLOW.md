@@ -119,7 +119,7 @@ model: claude-sonnet-4-6
   upstream update. See CLAUDE.md §"Custom extensions" for the full contract.
 -->
 
-Read CLAUDE.md if it exists for repo-specific context and conventions.
+Read README.md for the development checks, RFC process and release conventions.
 
 ---
 
